@@ -6,43 +6,14 @@
 <meta name="theme-color" content="#240d20">
 <title>The Secret of My Heart</title>
 <style>
-:root{--bg:#160b19;--panel:#2a1429;--pink:#ff9fbd;--rose:#f36f9b;--gold:#f6d89b;--cream:#fff4ee;--muted:#d9b9ca}
+:root{--bg:#160b19;--panel:#2a1429;--pink:#ff9fbd;--rose:#f36f9b;--gold:#f6d89b;--cream:#fff4ee;--muted:#d9b9ca;--mint:#b8eadb}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#552344 0%,#281329 43%,#100912 100%);overflow-x:hidden}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(2px 2px at 20% 30%,#fff 45%,transparent 55%),radial-gradient(1px 1px at 70% 20%,#ffd6e4 45%,transparent 55%),radial-gradient(2px 2px at 85% 75%,#fff 45%,transparent 55%),radial-gradient(1px 1px at 35% 80%,#fff 45%,transparent 55%);background-size:220px 220px}
-.wrap{width:min(720px,92%);margin:auto;padding:28px 0 50px;position:relative}
-.top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:12px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
-.pill{border:1px solid #87506f;border-radius:30px;padding:8px 12px}
-main{margin-top:38px}
-.screen{display:none;animation:rise .45s ease}
-.screen.active{display:block}
-@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.hero{text-align:center;padding:25px 12px 10px}
-.eyebrow{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
-h1{font-size:clamp(38px,9vw,68px);line-height:.98;font-weight:normal;margin:18px 0;color:#ffe4ed;text-shadow:0 4px 28px #e65d9b55}
-h2{font-size:clamp(27px,6vw,39px);font-weight:normal;line-height:1.1;margin:12px 0 16px}
-p{font-size:17px;line-height:1.65;color:#f1dce6}
-.sub{color:var(--muted);font-size:15px}
-.heart{font-size:55px;display:block;margin:10px auto;filter:drop-shadow(0 0 16px #ff6ea0)}
-.card{background:linear-gradient(145deg,#3a1d38ee,#241326f5);border:1px solid #9b5b7b66;border-radius:24px;padding:26px;box-shadow:0 18px 55px #0005;margin:18px 0}
-.btn{width:100%;border:0;border-radius:15px;padding:16px 18px;margin-top:12px;background:linear-gradient(100deg,#f58bad,#d95789);color:#2a1022;font-weight:bold;font-size:16px;cursor:pointer;box-shadow:0 8px 25px #e95d9440;transition:transform .15s}
-.btn:active{transform:scale(.98)}
-.btn.secondary{background:#45253f;color:#ffe5ee;border:1px solid #98617d;box-shadow:none}
-input{width:100%;padding:15px;border-radius:12px;border:1px solid #98617d;background:#1c1020;color:white;font-size:16px;margin:8px 0 4px;outline:none}
-input:focus{border-color:var(--pink)}
-.progress{height:6px;background:#56334e;border-radius:20px;overflow:hidden;margin:15px 0 22px}
-.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#f58bad,#f6d89b);transition:width .3s}
-.level{font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
-.question{font-size:23px;line-height:1.35;color:#fff0f5;margin:15px 0 20px}
-.choice{display:block;width:100%;text-align:left;padding:15px 16px;border-radius:14px;margin:10px 0;background:#321b32;border:1px solid #79506e;color:#ffedf3;font:16px Georgia;cursor:pointer}
-.choice:hover{border-color:var(--pink);background:#492440}
-.feedback{min-height:28px;color:var(--gold);font-size:15px;margin-top:13px;line-height:1.5}
-.note{border-left:2px solid var(--pink);padding:3px 0 3px 16px;color:#f7dce7;font-style:italic;font-size:18px;line-height:1.6}
-.center{text-align:center}
-.small{font:12px Arial,sans-serif;color:#b995aa;line-height:1.5}
-footer{text-align:center;margin-top:34px;color:#98788e;font:11px Arial,sans-serif;letter-spacing:1px}
-.sparkle{color:var(--gold)}
-@media(max-width:420px){.card{padding:21px}.wrap{width:91%}.question{font-size:21px}}
+.wrap{width:min(760px,92%);margin:auto;padding:28px 0 50px;position:relative}.top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:12px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}.pill{border:1px solid #87506f;border-radius:30px;padding:8px 12px}main{margin-top:38px}.screen{display:none;animation:rise .45s ease}.screen.active{display:block}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.hero{text-align:center;padding:25px 12px 10px}.eyebrow{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}h1{font-size:clamp(38px,9vw,68px);line-height:.98;font-weight:normal;margin:18px 0;color:#ffe4ed;text-shadow:0 4px 28px #e65d9b55}h2{font-size:clamp(27px,6vw,39px);font-weight:normal;line-height:1.1;margin:12px 0 16px}p{font-size:17px;line-height:1.65;color:#f1dce6}.sub{color:var(--muted);font-size:15px}.heart{font-size:55px;display:block;margin:10px auto;filter:drop-shadow(0 0 16px #ff6ea0)}
+.card{background:linear-gradient(145deg,#3a1d38ee,#241326f5);border:1px solid #9b5b7b66;border-radius:24px;padding:26px;box-shadow:0 18px 55px #0005;margin:18px 0}.btn{width:100%;border:0;border-radius:15px;padding:16px 18px;margin-top:12px;background:linear-gradient(100deg,#f58bad,#d95789);color:#2a1022;font-weight:bold;font-size:16px;cursor:pointer;box-shadow:0 8px 25px #e95d9440;transition:transform .15s,filter .15s}.btn:hover{filter:brightness(1.08)}.btn:active{transform:scale(.98)}.btn.secondary{background:#45253f;color:#ffe5ee;border:1px solid #98617d;box-shadow:none}input{width:100%;padding:15px;border-radius:12px;border:1px solid #98617d;background:#1c1020;color:white;font-size:16px;margin:8px 0 4px;outline:none}input:focus{border-color:var(--pink)}
+.progress{height:7px;background:#56334e;border-radius:20px;overflow:hidden;margin:15px 0 20px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#f58bad,#f6d89b);transition:width .35s}.level{font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}.case-line{display:flex;justify-content:space-between;align-items:center;gap:12px}.chapter{color:var(--mint);font:12px Arial,sans-serif;letter-spacing:1px}.question{font-size:23px;line-height:1.35;color:#fff0f5;margin:15px 0 20px}.choice{display:block;width:100%;text-align:left;padding:15px 16px;border-radius:14px;margin:10px 0;background:#321b32;border:1px solid #79506e;color:#ffedf3;font:16px Georgia;cursor:pointer;transition:background .15s,border-color .15s,transform .15s}.choice:hover{border-color:var(--pink);background:#492440;transform:translateX(3px)}.choice:disabled{cursor:default}.feedback{min-height:28px;color:var(--gold);font-size:15px;margin-top:13px;line-height:1.5}.note{border-left:2px solid var(--pink);padding:3px 0 3px 16px;color:#f7dce7;font-style:italic;font-size:18px;line-height:1.6}.center{text-align:center}.small{font:12px Arial,sans-serif;color:#b995aa;line-height:1.5}.tiny{font:11px Arial,sans-serif;color:#b995aa}.notebook{margin-top:20px;border:1px solid #79506e;border-radius:18px;padding:16px;background:#20122599}.notebook-head{display:flex;justify-content:space-between;align-items:center;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}.clues{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.clue{border:1px solid #8f6078;background:#321b32;border-radius:99px;padding:7px 10px;color:#ffe4ed;font-size:13px}.clue.locked{color:#a98599;border-style:dashed}.map{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:19px 0 7px}.map-dot{height:9px;border-radius:20px;background:#57334d}.map-dot.current{background:var(--gold);box-shadow:0 0 12px #f6d89b}.map-dot.done{background:var(--rose)}footer{text-align:center;margin-top:34px;color:#98788e;font:11px Arial,sans-serif;letter-spacing:1px}.sparkle{color:var(--gold)}.final-list{display:grid;gap:8px;margin:17px 0}.final-list div{border-left:2px solid var(--gold);padding-left:12px;color:#f6dce7;font-size:15px}@media(max-width:520px){.card{padding:21px}.wrap{width:91%}.question{font-size:21px}.map{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
 <body>
@@ -50,83 +21,42 @@ footer{text-align:center;margin-top:34px;color:#98788e;font:11px Arial,sans-seri
   <div class="top"><span>✦ a little secret ✦</span><span class="pill">for one special girl</span></div>
   <main>
     <section class="screen active" id="welcome">
-      <div class="hero">
-        <span class="heart">💌</span>
-        <div class="eyebrow">a romantic mystery adventure</div>
-        <h1>The Secret<br>of My Heart</h1>
-        <p>Somewhere in these little mysteries is a message meant only for you.</p>
-        <p class="sub">Take your time, follow the clues, and unlock what's hiding behind every heart.</p>
-      </div>
-      <div class="card">
-        <label for="player" class="eyebrow">Before we begin...</label>
-        <p style="margin:8px 0 4px">What should I call the beautiful detective playing this game?</p>
-        <input id="player" maxlength="24" placeholder="Your lovely name or nickname">
-        <button class="btn" onclick="begin()">unlock the first secret ♥</button>
-        <p class="small center">A tiny adventure made with affection. No scores to stress about — just clues, smiles and surprises.</p>
-      </div>
+      <div class="hero"><span class="heart">💌</span><div class="eyebrow">a romantic mystery adventure</div><h1>The Secret<br>of My Heart</h1><p>Someone has scattered eight little clues beneath the moonlight.</p><p class="sub">Follow the trail through gardens, letters, music and memories — then discover the message waiting at the end.</p></div>
+      <div class="card"><label for="player" class="eyebrow">Before we begin...</label><p style="margin:8px 0 4px">What should I call the beautiful detective playing this game?</p><input id="player" maxlength="24" placeholder="Your lovely name or nickname"><button class="btn" onclick="begin()">enter the moonlit mystery ♥</button><p class="small center">Eight chapters · gentle puzzles · one very romantic secret</p></div>
     </section>
 
     <section class="screen" id="game">
-      <div class="card">
-        <div class="level" id="level">mystery 1 of 5</div>
-        <div class="progress"><span id="bar"></span></div>
-        <div class="eyebrow">case file <span id="caseNo">01</span></div>
-        <h2 id="title">The First Clue</h2>
-        <p id="intro" class="sub"></p>
-        <div class="question" id="question"></div>
-        <div id="choices"></div>
-        <div class="feedback" id="feedback" aria-live="polite"></div>
-      </div>
-      <button class="btn secondary" onclick="showHint()">need a little hint? ✨</button>
-      <p class="small center" id="hint" style="display:none"></p>
+      <div class="card"><div class="case-line"><div class="level" id="level">chapter 1 of 8</div><div class="chapter" id="chapter">the moonlit envelope</div></div><div class="map" id="map"></div><div class="progress"><span id="bar"></span></div><div class="eyebrow">case file <span id="caseNo">01</span></div><h2 id="title">The Moonlit Envelope</h2><p id="intro" class="sub"></p><div class="question" id="question"></div><div id="choices"></div><div class="feedback" id="feedback" aria-live="polite"></div></div>
+      <button class="btn secondary" onclick="showHint()">need a little hint? ✨</button><p class="small center" id="hint" style="display:none"></p>
+      <div class="notebook"><div class="notebook-head"><span>♡ detective's notebook</span><span id="clueCount">0 / 8 clues</span></div><div class="clues" id="clues"></div></div>
     </section>
 
-    <section class="screen" id="reward">
-      <div class="hero">
-        <span class="heart">🌹</span>
-        <div class="eyebrow">clue unlocked</div>
-        <h2 id="rewardTitle">A little truth</h2>
-      </div>
-      <div class="card"><p class="note" id="rewardText"></p></div>
-      <button class="btn" onclick="nextLevel()">continue the mystery →</button>
-    </section>
+    <section class="screen" id="reward"><div class="hero"><span class="heart" id="rewardIcon">🌙</span><div class="eyebrow">clue unlocked</div><h2 id="rewardTitle">A little truth</h2></div><div class="card"><p class="note" id="rewardText"></p><p class="tiny center" id="clueFound"></p></div><button class="btn" onclick="nextLevel()" id="continueBtn">follow the next clue →</button></section>
 
-    <section class="screen" id="final">
-      <div class="hero">
-        <span class="heart">💖</span>
-        <div class="eyebrow">case closed</div>
-        <h1>You found<br>the secret</h1>
-        <p id="finalGreeting"></p>
-      </div>
-      <div class="card">
-        <div class="eyebrow">the message hidden in every clue</div>
-        <h2 style="color:var(--pink)">it's you. it's always been you.</h2>
-        <p>Out of all the people in this world, you're the one who makes ordinary moments feel special. Your smile, your heart, your little ways of being you — they're all things I treasure.</p>
-        <p>I may not have a thousand perfect words, but I know this: I'm grateful to have you in my life, and I hope I keep giving you reasons to smile.</p>
-        <p class="center" style="font-size:22px;color:var(--gold)">♥ yours, always ♥</p>
-      </div>
-      <button class="btn" onclick="restart()">play our little mystery again ↻</button>
-      <p class="small center">P.S. Your reward is one real-life hug and as many kisses as you can collect. 💋</p>
-    </section>
+    <section class="screen" id="final"><div class="hero"><span class="heart">💖</span><div class="eyebrow">case closed</div><h1>You found<br>the secret</h1><p id="finalGreeting"></p></div><div class="card"><div class="eyebrow">the message hidden in every clue</div><h2 style="color:var(--pink)">it was always leading back to you.</h2><p>Across every little mystery, the answer was never a place or a thing. It was the feeling of being chosen, remembered, listened to and loved.</p><div class="final-list" id="finalList"></div><p>I hope this tiny adventure reminds you how special you are — not only when the stars are bright, but on every ordinary day too.</p><p class="center" style="font-size:22px;color:var(--gold)">♥ yours, always ♥</p></div><button class="btn" onclick="restart()">begin our mystery again ↻</button><p class="small center">P.S. Your reward is one real-life hug and as many kisses as you can collect. 💋</p></section>
   </main>
   <footer>MADE OF LITTLE CLUES & A LOT OF LOVE · ♥</footer>
 </div>
 <script>
-const levels = [
- {title:"The First Clue",intro:"Detective, every mystery begins with a question. Look closely — the answer is hiding in the feeling.",q:"If someone wanted to make your day brighter, what would matter most?",choices:["A thoughtful message that arrives unexpectedly","A huge expensive surprise","A message with no meaning"],answer:0,hint:"Think about the little things that can make your heart smile.",reward:"Sometimes the smallest message can say the biggest thing: someone remembered you, thought of you, and wanted you to smile. ❤️"},
- {title:"The Language of Smiles",intro:"A secret admirer has left three possibilities. Only one unlocks the next clue.",q:"What is one of the sweetest things about a genuine smile?",choices:["It can make someone else's day better","It means everything is always perfect","It costs a lot of money"],answer:0,hint:"A smile can be a gift without spending anything.",reward:"Your smile has a way of making things feel lighter. I hope life gives you a hundred reasons to wear it. 😊"},
- {title:"A Heart's Little Code",intro:"You've found a coded note. Choose the answer that feels most like real affection.",q:"Which one sounds most like being truly cared for?",choices:["Being remembered even on an ordinary day","Only being noticed when there's a celebration","Being promised things that never happen"],answer:0,hint:"Real affection also shows up in the ordinary moments.",reward:"You deserve the kind of love that remembers the little details, listens, checks in, and makes room for you. You matter — even on the most ordinary days. 💗"},
- {title:"The Unexpected Twist",intro:"The mystery is getting closer. This time, the clue is about what makes a moment unforgettable.",q:"Choose your perfect little romantic moment.",choices:["A quiet walk, hands held, and honest conversation","A room full of strangers watching","A perfect picture with no real memory"],answer:0,hint:"Sometimes the best moments are simple and shared.",reward:"It doesn't have to be fancy. A little time together, a hand to hold, and a reason to laugh would be more than enough. 🌙"},
- {title:"The Final Door",intro:"One last question stands between you and the secret. Choose with your heart.",q:"What is the loveliest thing someone can give another person?",choices:["A little attention, honesty, kindness and care","A promise they don't intend to keep","A gift just to show off"],answer:0,hint:"The best gifts aren't always things you can wrap.",reward:"You did it, beautiful detective. Every clue was leading to one simple truth: you are appreciated more than you know. Now open your final message. 💌"}
+const levels=[
+ {chapter:'the moonlit envelope',icon:'💌',title:'The Moonlit Envelope',intro:'A pink envelope waits beneath a silver moon. Inside is a question written in a familiar hand.',q:'What makes a small romantic gesture feel truly special?',choices:['The thought and care behind it','How expensive it looks','How many people get to see it'],answer:0,hint:'The heart notices intention before it notices price.',reward:'The first seal opens. The sweetest surprises are made from attention — the quiet proof that someone knows your heart and wanted to make it smile.',clue:'thoughtfulness'},
+ {chapter:'the garden of stars',icon:'🌹',title:'The Garden of Stars',intro:'You follow a trail of rose petals into a secret garden. Three constellations shimmer above the flowers.',q:'Which constellation would guide two hearts safely home?',choices:['The one that points to patience, honesty and laughter','The one that promises everything will always be perfect','The one that shines only when nobody is looking'],answer:0,hint:'Real love is not perfect; it is steady, honest and warm.',reward:'A star settles into your notebook. The best kind of love is a place where you can be yourself, laugh freely and still feel safe when the night gets quiet.',clue:'a safe place'},
+ {chapter:'the missing ribbon',icon:'🎀',title:'The Missing Ribbon',intro:'A velvet ribbon has vanished from the old wishing tree. A note says: “I grow when shared, but I cannot be bought.”',q:'What is the missing ribbon?',choices:['Kindness','A secret kept forever','A trophy'],answer:0,hint:'It costs nothing, but it can change someone’s whole day.',reward:'You found it tied around a little branch. Kindness is the ribbon that keeps beautiful memories together — especially when given without being asked.',clue:'gentle kindness'},
+ {chapter:'the secret café',icon:'☕',title:'The Secret Café',intro:'A candlelit table is set for two. The menu offers three memories, but only one keeps its magic after the music fades.',q:'Which moment would you choose for a perfect little date?',choices:['A slow walk, shared stories and hands held','A perfect photo with no time to talk','A grand display where everyone is watching'],answer:0,hint:'The best memories leave warmth behind, not just pictures.',reward:'The café door opens. A simple moment becomes unforgettable when two people are present enough to enjoy it together.',clue:'time together'},
+ {chapter:'the rose cipher',icon:'🔐',title:'The Rose Cipher',intro:'Each rose carries a letter. The note reads: “The key is not a word. It is what you do when someone speaks.”',q:'Which action is the key to the cipher?',choices:['Listening with your whole heart','Waiting for your turn to talk','Guessing what the other person means'],answer:0,hint:'A heart can feel heard before it receives an answer.',reward:'The roses rearrange into a secret word: LISTEN. Being truly heard is one of the most tender forms of being loved.',clue:'listen deeply'},
+ {chapter:'the lighthouse promise',icon:'🕯️',title:'The Lighthouse Promise',intro:'At the edge of the sea, a lighthouse keeper offers three promises. One will keep shining after the storm.',q:'What promise is strong enough to guide love through difficult days?',choices:['I will be honest, patient and present','I will never let life change','I will only stay when everything is easy'],answer:0,hint:'A lasting promise makes room for real life.',reward:'The lighthouse glows. Love is not the absence of storms; it is choosing to face them with honesty, patience and a hand to hold.',clue:'steady presence'},
+ {chapter:'the music box',icon:'🎶',title:'The Locked Music Box',intro:'A tiny music box plays three notes: remember, notice, return. The final note is missing.',q:'What should the last note be?',choices:['Keep choosing each other','Forget the little things','Wait for a perfect future'],answer:0,hint:'Love is not only a feeling; it is also a beautiful decision made again and again.',reward:'The music begins. Every lasting love story is written in small choices: checking in, making time, apologising, laughing and returning to one another.',clue:'choose each other'},
+ {chapter:'the final key',icon:'🗝️',title:'The Final Key',intro:'At last, you reach a little door under the moon. It has one question carved into the wood.',q:'After every clue, every turn and every adventure, what is the greatest treasure?',choices:['A heart that feels seen, valued and loved','A secret nobody can share','A perfect story with no surprises'],answer:0,hint:'The treasure is not something you hold. It is someone you make feel precious.',reward:'The final key turns. The whole trail was made to say one simple thing: you are cherished, exactly as you are.',clue:'you are cherished'}
 ];
-let current=0, playerName="beautiful girl", unlocked=false;
+let current=0,playerName='beautiful girl',found=[];
 function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
-function begin(){const val=document.getElementById('player').value.trim();playerName=val||"beautiful girl";current=0;renderLevel();show('game');}
-function renderLevel(){const l=levels[current];document.getElementById('level').textContent=`mystery ${current+1} of ${levels.length}`;document.getElementById('caseNo').textContent=String(current+1).padStart(2,'0');document.getElementById('bar').style.width=(current/levels.length*100)+'%';document.getElementById('title').textContent=l.title;document.getElementById('intro').textContent=l.intro;document.getElementById('question').textContent=l.q;document.getElementById('feedback').textContent='';document.getElementById('hint').style.display='none';document.getElementById('hint').textContent=l.hint;const box=document.getElementById('choices');box.innerHTML='';l.choices.forEach((c,i)=>{const b=document.createElement('button');b.className='choice';b.textContent=['A. ','B. ','C. '][i]+c;b.onclick=()=>choose(i);box.appendChild(b);});}
-function choose(i){const l=levels[current],fb=document.getElementById('feedback');if(i===l.answer){document.querySelectorAll('.choice').forEach(b=>b.disabled=true);fb.textContent="✨ that's the one... a little secret has been unlocked";document.getElementById('rewardTitle').textContent=l.title+' — unlocked';document.getElementById('rewardText').textContent=l.reward;setTimeout(()=>show('reward'),650);}else{fb.textContent='not quite, lovely detective... try again. 💗';}}
+function begin(){const val=document.getElementById('player').value.trim();playerName=val||'beautiful girl';current=0;found=[];renderLevel();show('game');}
+function renderMap(){document.getElementById('map').innerHTML=levels.map((_,i)=>`<span class="map-dot ${i<current?'done':''} ${i===current?'current':''}"></span>`).join('');document.getElementById('clues').innerHTML=levels.map((l,i)=>`<span class="clue ${found.includes(i)?'':'locked'}">${found.includes(i)?'♡ '+l.clue:'? sealed clue'}</span>`).join('');document.getElementById('clueCount').textContent=`${found.length} / ${levels.length} clues`;}
+function renderLevel(){const l=levels[current];document.getElementById('level').textContent=`chapter ${current+1} of ${levels.length}`;document.getElementById('chapter').textContent=l.chapter;document.getElementById('caseNo').textContent=String(current+1).padStart(2,'0');document.getElementById('bar').style.width=(current/levels.length*100)+'%';document.getElementById('title').textContent=l.title;document.getElementById('intro').textContent=l.intro;document.getElementById('question').textContent=l.q;document.getElementById('feedback').textContent='';document.getElementById('hint').style.display='none';document.getElementById('hint').textContent=l.hint;const box=document.getElementById('choices');box.innerHTML='';l.choices.forEach((c,i)=>{const b=document.createElement('button');b.className='choice';b.textContent=['A. ','B. ','C. '][i]+c;b.onclick=()=>choose(i);box.appendChild(b);});renderMap();}
+function choose(i){const l=levels[current],fb=document.getElementById('feedback');if(i===l.answer){document.querySelectorAll('.choice').forEach(b=>b.disabled=true);if(!found.includes(current))found.push(current);fb.textContent='✨ that is the one... a new clue has been unlocked';document.getElementById('rewardIcon').textContent=l.icon;document.getElementById('rewardTitle').textContent=l.title+' — unlocked';document.getElementById('rewardText').textContent=l.reward;document.getElementById('clueFound').textContent=`Notebook clue collected: ${l.clue}`;setTimeout(()=>show('reward'),600);}else{fb.textContent='not quite, lovely detective... follow your heart and try again. 💗';}}
 function showHint(){document.getElementById('hint').style.display='block';}
-function nextLevel(){current++;if(current>=levels.length){document.getElementById('bar').style.width='100%';document.getElementById('finalGreeting').textContent=`You solved every clue, ${playerName}... and there's one last thing I want you to know.`;show('final');}else{renderLevel();show('game');}}
-function restart(){current=0;document.getElementById('player').value=playerName==='beautiful girl'?'':playerName;show('welcome');}
+function nextLevel(){current++;if(current>=levels.length){document.getElementById('bar').style.width='100%';document.getElementById('finalGreeting').textContent=`You solved every clue, ${playerName}... and the last secret is meant only for you.`;document.getElementById('finalList').innerHTML=found.map(i=>`<div>${levels[i].icon} ${levels[i].clue}</div>`).join('');show('final');}else{renderLevel();show('game');}}
+function restart(){current=0;found=[];document.getElementById('player').value=playerName==='beautiful girl'?'':playerName;show('welcome');}
 </script>
 </body>
 </html>
